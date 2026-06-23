@@ -1,0 +1,11 @@
+{
+  "name": "convert",
+  "version": "0.1.0",
+  "description": "Conversion copywriting skills for AI agents — grill, write, critique. Direct-response copy for landing pages and social posts.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/giorgosn/convert"
+  },
+  "license": "MIT",
+  "packageManager": "npm@10.9.4"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "convert",
+  "skills": [
+    "./skills/copy-brief",
+    "./skills/copy-principles",
+    "./skills/landing-copy",
+    "./skills/social-copy"
+  ],
+  "agents": [
+    "./agents/copy-critic.md"
+  ]
+}
